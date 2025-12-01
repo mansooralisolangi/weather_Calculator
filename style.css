@@ -1,0 +1,105 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Roboto', sans-serif;
+}
+
+body {
+    background: url("https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1950&q=80") no-repeat center/cover;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.main_container {
+    width: 100%;
+    max-width: 400px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    margin-top: 50px;
+}
+
+h1 {
+    color: #3184aa;
+    text-align: center;
+    text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.5);
+}
+
+
+.search_box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+#propmt_weather {
+    padding: 12px 16px;
+    width: 200px;
+    border-radius: 12px;
+    border: 1px solid rgba(31, 140, 155, 0.3);
+    background-color: rgba(43, 146, 172, 0.1);
+    color: rgb(10, 88, 151);
+    outline: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+#propmt_weather::placeholder {
+    color: rgba(8, 76, 99, 0.7);
+    font-size: large;
+}
+
+#propmt_weather:focus {
+    border-color: #00d4ff;
+    background-color: rgba(17, 79, 121, 0.2);
+}
+
+button {
+    padding: 12px 20px;
+    font-size: 16px;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    background: linear-gradient(45deg, #00d4ff, #0052d4);
+    color: white;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+
+.child {
+    display: none;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    width: 100%;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    color: rgb(5, 45, 63);
+    border: 1px solid rgba(9, 86, 138, 0.3);
+    animation: fadeIn 0.6s ease-in-out;
+}
+
+.child h2 {
+    margin: 10px 0;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
